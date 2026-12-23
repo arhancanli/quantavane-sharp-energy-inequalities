@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this paper or the programs, please cite them as below. For the scalar field the sharp bounds are due to X. Wang, doi:10.5281/zenodo.22885179 (stationary worldlines), and Y. Maeda, doi:10.5281/zenodo.24641892 (Lorentzian sampling)."
+title: "Sharp quantum energy inequalities for free massless fields: stationary worldlines and Lorentzian sampling"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+date-released: 2026-12-24
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-sharp-energy-inequalities"
+preferred-citation:
+  type: article
+  title: "Sharp quantum energy inequalities for free massless fields: stationary worldlines and Lorentzian sampling"
+  authors:
+    - family-names: Canli
+      given-names: Arhan
+      affiliation: Quantavane
+  year: 2026
+  url: "https://github.com/arhancanli/quantavane-sharp-energy-inequalities"
+references:
+  - type: article
+    title: "Quantum energy inequalities: exact stationary frontiers and sharp energy-resource limits"
+    authors:
+      - family-names: Wang
+        given-names: Xinjun
+    year: 2026
+    doi: 10.5281/zenodo.22885179
+  - type: article
+    title: "The sharp constant of the Lorentzian-averaged quantum inequalities for phi-dot^2 and the energy density in four dimensions for the massless scalar field"
+    authors:
+      - family-names: Maeda
+        given-names: Yukie
+    year: 2026
+    doi: 10.5281/zenodo.24641892
+  - type: article
+    title: "Quantum Energy Inequalities with a twist: rotating frames along stationary worldlines"
+    authors:
+      - family-names: Fewster
+        given-names: Christopher J.
+      - family-names: Lomax Ford
+        given-names: Daniel
+    year: 2026
+    url: "https://arxiv.org/abs/2610.14927"
