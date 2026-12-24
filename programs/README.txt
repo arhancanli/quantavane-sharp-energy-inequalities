@@ -1,5 +1,5 @@
 Programs for "Sharp quantum energy inequalities for free massless fields: stationary worldlines and Lorentzian sampling"
-(Arhan Canli, Quantavane), version 1.0
+(Arhan Canli, Quantavane), version 1.1
 https://github.com/arhancanli/quantavane-sharp-energy-inequalities
 
 Python 3.9 or newer with numpy, scipy and python-flint (python3 -m pip install numpy scipy python-flint). Run them inside this folder.
@@ -25,3 +25,11 @@ Each program contains controls: wrong statements that it has to reject.
    Lower bounds for X_1, X_2, X_3 in ball arithmetic (python-flint). Control: a bound that 16 modes cannot give.
 6. python3 double_null.py
    The constant of Theorem 3 from the formula and from finitely many modes (floating point). Control: a wrong sign.
+7. python3 certificates.py                                                             (new in version 1.1)
+   Floating point test for the proof of Theorem 10, n = 2 and 3, on a grid with a smooth cut-off at large frequencies: the minimiser B_* of
+   the dual problem gives X_n/4; the operators B_j are admissible; c(B_j; f) tends to X_n/4 for growing j, and c(B_j; f theta_R^2) tends to
+   c(B_j; f) for growing R. Controls: B = 0, a missing term, and the wrong sign of the frequencies.
+8. python3 attainment_em.py                                                            (new in version 1.1)
+   Floating point test for Lemma 13 (Theorem 12) and the electromagnetic field, four motions: equations (6) and (8) agree; the two-form
+   U belonging to a zero of C(E) vanishes on the worldline but not elsewhere; the residue on the horizon has the form used in the proof.
+   Controls: a wrong sign in equation (8), and a polynomial of too low degree.

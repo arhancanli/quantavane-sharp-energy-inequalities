@@ -33,3 +33,7 @@ jobs:
         run: ./run_and_check.sh python3 modes_exact.py
       - name: Doubly smeared null energy, with a control
         run: ./run_and_check.sh python3 double_null.py
+      - name: Operators in the proof of Theorem 10, floating point, with controls
+        run: ./run_and_check.sh python3 certificates.py
+      - name: Electromagnetic field, Lemma 13 and equations (6) and (8), floating point, with controls
+        run: ./run_and_check.sh python3 attainment_em.py
